@@ -1,4 +1,4 @@
-# config-repo  
+# config-repo
 
 A short description of what this project does.
 
